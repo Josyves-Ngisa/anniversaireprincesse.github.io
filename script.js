@@ -178,7 +178,7 @@ tlItems.forEach(el   => revealObserver.observe(el));
    ════════════════════════════════ */
 const letterText = `Ma très chère Princesse Mangongolo,
 
-En ce jour si particulier, je veux que tu saches à quel point ta présence illumine chacune de mes journées. Tu es bien plus qu'une anniversaire à célébrer — tu es une célébration vivante, un miracle quotidien que je chéris de tout mon être.
+En ce jour si particulier, je veux que tu saches à quel point ta présence illumine chacune de mes journées.un miracle quotidien que je chéris de tout mon être.
 
 On dit que le diamant Cullinan est la plus grande gemme jamais découverte. Mais moi, je sais que la plus précieuse des trouvailles, c'est toi. Tu as cette rareté absolue des êtres qui n'existent qu'une seule fois dans l'univers — unique, pure, éblouissante.
 
